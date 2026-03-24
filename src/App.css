@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: #f5f0e8;
+  color: #2c1e0f;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  max-width: 480px;
+  width: 100%;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+h1 {
+  font-size: 1.6rem;
+  text-align: center;
+  color: #3b2a14;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  text-align: center;
+  color: #6b5a47;
+  margin-top: -0.75rem;
+}
+
+/* Input */
+.number-input {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 300px;
+}
+
+.number-input label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #4a3a28;
+}
+
+.number-input input {
+  padding: 0.65rem 1rem;
+  font-size: 1.25rem;
+  border: 2px solid #c4b59a;
+  border-radius: 8px;
+  background: #fffdf8;
+  color: #2c1e0f;
+  text-align: center;
+  letter-spacing: 0.1em;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.number-input input:focus {
+  border-color: #8b6f47;
+}
+
+.number-input input::placeholder {
+  color: #b8a88e;
+  letter-spacing: normal;
+}
+
+/* Preview */
+.preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.5rem;
+  background: #fff;
+  border: 2px solid #d9cdb8;
+  border-radius: 12px;
+  min-height: 340px;
+  min-width: 240px;
+  justify-content: center;
+}
+
+.preview svg {
+  display: block;
+}
+
+.number-label {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #6b5a47;
+}
+
+.placeholder {
+  font-size: 0.9rem;
+  color: #a89a84;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Button */
+.download-btn {
+  padding: 0.7rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #6b5a47;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+}
+
+.download-btn:hover:not(:disabled) {
+  background: #4a3a28;
+}
+
+.download-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="4" fill="#f5f0e8"/>
+  <!-- Staff -->
+  <line x1="16" y1="3" x2="16" y2="29" stroke="#2c1e0f" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Cyfra cysterska 9: top line + bottom line + right vertical (jedności, prawy-góra) -->
+  <line x1="16" y1="3" x2="26" y2="3" stroke="#2c1e0f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="16" y1="10" x2="26" y2="10" stroke="#2c1e0f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="26" y1="3" x2="26" y2="10" stroke="#2c1e0f" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Cyfra cysterska 9: dziesiątki (lewy-góra, mirror) -->
+  <line x1="16" y1="3" x2="6" y2="3" stroke="#2c1e0f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="16" y1="10" x2="6" y2="10" stroke="#2c1e0f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="6" y1="3" x2="6" y2="10" stroke="#2c1e0f" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Cyfra cysterska 9: setki (prawy-dół, mirror Y) -->
+  <line x1="16" y1="29" x2="26" y2="29" stroke="#2c1e0f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="16" y1="22" x2="26" y2="22" stroke="#2c1e0f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="26" y1="22" x2="26" y2="29" stroke="#2c1e0f" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Cyfra cysterska 9: tysiące (lewy-dół, mirror XY) -->
+  <line x1="16" y1="29" x2="6" y2="29" stroke="#2c1e0f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="16" y1="22" x2="6" y2="22" stroke="#2c1e0f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="6" y1="22" x2="6" y2="29" stroke="#2c1e0f" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
